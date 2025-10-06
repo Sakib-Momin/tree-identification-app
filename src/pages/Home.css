@@ -1,0 +1,217 @@
+/* src/pages/Home.css */
+
+/* Main Container */
+.home-container {
+    width: 100%;
+    min-height: 100vh;
+    overflow-x: hidden;
+}
+
+/* Header Styles */
+.header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 10;
+    background: rgba(0, 0, 0, 0.4);
+    backdrop-filter: blur(6px);
+    padding: 20px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: white;
+    box-sizing: border-box; /* Ensure padding doesn’t cause overflow */
+    overflow: hidden; /* Prevent header from overflowing */
+}
+
+.header .logo {
+    font-size: 28px;
+    font-weight: bold;
+}
+
+/* Navigation Link Styles */
+.header nav {
+    display: flex;
+    gap: 20px;
+    margin-left: auto; /* Push the nav links to the right */
+}
+
+.header nav a {
+    font-size: 18px;
+    color: white;
+    text-decoration: none;
+}
+
+.header nav a:hover {
+    color: #4caf50;
+}
+
+/* Slider Section */
+.slider {
+    height: 100vh;
+    position: relative;
+    overflow: hidden;
+}
+
+.slide {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-size: cover;
+    background-position: center;
+    opacity: 0;
+    transition: opacity 1s ease-in-out;
+}
+
+.slide.active {
+    opacity: 1;
+}
+
+/* Overlay for Slider */
+.overlay {
+    height: 100%;
+    width: 100%;
+    background: rgba(0, 0, 0, 0.55);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding-top: 60px;
+    color: white;
+}
+
+/* Text and Button Styles in Slider */
+.slide-text {
+    font-size: 3rem;
+    margin-bottom: 30px;
+    max-width: 700px;
+}
+
+.buttons .btn {
+    margin: 10px;
+    padding: 12px 30px;
+    border-radius: 30px;
+    font-size: 18px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.blog-btn {
+    background-color: #4caf50;
+    color: white;
+}
+
+.id-btn {
+    background-color: #2563eb;
+    color: white;
+}
+
+.blog-btn:hover {
+    background-color: #388e3c;
+}
+
+.id-btn:hover {
+    background-color: #1d4ed8;
+}
+
+/* Blog Preview Section */
+.blog-preview {
+    padding: 80px 30px;
+    background: #f7f7f7;
+    text-align: center;
+}
+
+.blog-preview h2 {
+    font-size: 32px;
+    margin-bottom: 40px;
+    color: #2f855a;
+}
+
+.blog-list {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+}
+
+.blog-card {
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    width: 300px;
+    overflow: hidden;
+    text-align: left;
+}
+
+.blog-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+.blog-card h3 {
+    font-size: 20px;
+    margin: 10px 15px;
+    color: #2d3748;
+}
+
+.blog-card p {
+    margin: 0 15px 10px;
+    color: #4a5568;
+    font-size: 15px;
+}
+
+.read-more {
+    display: block;
+    margin: 10px 15px 15px;
+    color: #3182ce;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+/* Responsive Fixes */
+@media (max-width: 768px) {
+    .slide-text {
+        font-size: 2rem;
+        padding: 0 10px;
+    }
+
+    .buttons .btn {
+        font-size: 16px;
+        padding: 10px 20px;
+    }
+
+    .header {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 20px;
+    }
+
+    .header nav {
+        margin-top: 10px;
+    }
+}
+
+@media (max-width: 480px) {
+    .slide-text {
+        font-size: 1.5rem;
+        margin-bottom: 20px;
+    }
+
+    .buttons .btn {
+        font-size: 14px;
+        padding: 8px 16px;
+    }
+
+    .blog-preview h2 {
+        font-size: 28px;
+    }
+
+    .blog-card {
+        width: 100%;
+    }
+}

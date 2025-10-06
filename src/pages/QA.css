@@ -1,0 +1,127 @@
+.qa-container {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 40px 20px;
+    background: linear-gradient(to right, #eafaf1, #d4f5e6);
+    min-height: 100vh;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  }
+  
+  .qa-title {
+    text-align: center;
+    font-size: 2.5rem;
+    color: #2f855a;
+    margin-bottom: 30px;
+  }
+  
+  .qa-form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-bottom: 30px;
+  }
+  
+  .qa-input {
+    padding: 15px;
+    font-size: 1rem;
+    border: 2px solid #a0d6b4;
+    border-radius: 12px;
+    outline: none;
+    transition: border-color 0.3s;
+  }
+  
+  .qa-input:focus {
+    border-color: #2f855a;
+  }
+  
+  .qa-button {
+    padding: 12px 20px;
+    background-color: #2f855a;
+    color: white;
+    border: none;
+    font-weight: bold;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: background 0.3s;
+  }
+  
+  .qa-button:hover {
+    background-color: #276749;
+  }
+  
+  .qa-list {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+  
+  .qa-card {
+    background: #ffffff;
+    border-radius: 18px;
+    padding: 20px;
+    box-shadow: 0 6px 12px rgba(0, 128, 0, 0.15);
+    transition: transform 0.3s;
+  }
+  
+  .qa-card:hover {
+    transform: scale(1.01);
+  }
+  
+  .qa-question {
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: #276749;
+  }
+  
+  .qa-asked-by {
+    font-size: 0.9rem;
+    color: #555;
+    margin-top: 4px;
+    margin-bottom: 10px;
+  }
+  
+  .qa-answers {
+    font-size: 1rem;
+    color: #333;
+    margin-top: 10px;
+  }
+  
+  .qa-answers ul {
+    padding-left: 20px;
+    margin-top: 5px;
+  }
+  
+  .qa-no-answer {
+    font-style: italic;
+    color: #777;
+    margin-top: 4px;
+  }
+  
+  .qa-answer-form {
+    margin-top: 15px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  
+  .qa-answer-form input {
+    padding: 12px;
+    border-radius: 10px;
+    border: 2px solid #c6f6d5;
+  }
+  
+  .qa-answer-form button {
+    padding: 10px;
+    background-color: #38a169;
+    color: white;
+    font-weight: bold;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: background 0.3s;
+  }
+  
+  .qa-answer-form button:hover {
+    background-color: #2f855a;
+  }
+  

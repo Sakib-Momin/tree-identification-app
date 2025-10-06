@@ -1,0 +1,143 @@
+/* Global Background */
+body {
+    background: linear-gradient(to right, #a8edea, #fed6e3);
+    font-family: 'Segoe UI', sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  /* Header */
+  .header {
+    background-color: #0f172a; /* Dark background for header */
+    color: #ffffff; /* White text for contrast */
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    padding: 1rem 2rem;
+    position: sticky;
+    top: 0;
+    z-index: 50;
+    width: 100%;
+  }
+  
+  .header-container {
+    max-width: 1280px;
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+  }
+  
+  .header-logo {
+    font-size: 1.875rem; /* text-3xl */
+    font-weight: bold;
+    color: #16a34a; /* green-600 */
+    font-family: serif;
+  }
+  
+  .nav {
+    display: flex;
+    gap: 1.5rem;
+  }
+  
+  .nav-link {
+    color: #ffffff; /* White text */
+    font-weight: 500;
+    padding: 0.5rem 1rem;
+    border-radius: 0.5rem;
+    transition: background-color 0.3s, color 0.3s;
+    text-decoration: none;
+  }
+  
+  .nav-link:hover {
+    background-color: #16a34a; /* green-600 */
+    color: #ffffff;
+  }
+  
+  /* Blog Page Styles */
+  .blog-container {
+    min-height: 90vh;
+    padding: 2rem;
+  }
+  
+  /* Blog Preview Section */
+  .blog-preview {
+    padding-top: 4rem;
+    text-align: center;
+  }
+  
+  /* Blog List */
+  .blog-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2rem;
+    justify-content: center;
+  }
+  
+  .blog-card {
+    background-color: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 320px;
+    padding: 1.5rem;
+    text-align: center;
+    transition: transform 0.3s ease;
+  }
+  
+  .blog-card:hover {
+    transform: scale(1.05);
+  }
+  
+  .blog-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 1rem;
+  }
+  
+  .blog-card h3 {
+    font-size: 1.5rem;
+    color: #2e7d32;
+    margin-bottom: 1rem;
+  }
+  
+  .blog-card p {
+    font-size: 1rem;
+    color: #555;
+    margin-bottom: 1.5rem;
+  }
+  
+  .read-more {
+    font-size: 1rem;
+    color: #16a34a;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s ease;
+  }
+  
+  .read-more:hover {
+    color: #256d27;
+  }
+  
+  /* Responsive Design */
+  @media (max-width: 768px) {
+    .blog-card {
+      width: 100%;
+      padding: 1rem;
+    }
+  
+    .blog-card img {
+      height: 150px;
+    }
+  
+    .blog-card h3 {
+      font-size: 1.2rem;
+    }
+  
+    .read-more {
+      font-size: 0.9rem;
+    }
+  }
+  

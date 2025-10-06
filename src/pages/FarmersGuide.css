@@ -1,0 +1,154 @@
+/* General Page Layout */
+.guide-page {
+    min-height: 100vh;
+    background-color: #f9fafb;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 3rem 2rem;
+    font-family: 'Roboto', sans-serif;
+  }
+  
+  /* Guide Card */
+  .guide-card {
+    background-color: #ffffff;
+    padding: 2rem;
+    border-radius: 15px;
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.1);
+    max-width: 400px;
+    width: 100%;
+    text-align: center;
+    animation: fadeIn 2s ease-out;
+  }
+  
+  .guide-title {
+    font-size: 2.5rem;
+    color: #388e3c;
+    margin-bottom: 1.5rem;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 700;
+  }
+  
+  .form-group {
+    margin-bottom: 1.5rem;
+  }
+  
+  .form-label {
+    font-size: 1rem;
+    color: #388e3c;
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+  }
+  
+  .form-select {
+    width: 100%;
+    padding: 0.8rem;
+    border: 2px solid #388e3c;
+    border-radius: 10px;
+    font-size: 1rem;
+    color: #388e3c;
+    background-color: #f0f9f4;
+    transition: all 0.3s ease;
+  }
+  
+  .form-select:focus {
+    border-color: #81c784;
+    outline: none;
+    background-color: #ffffff;
+  }
+  
+  .submit-button {
+    background-color: #388e3c;
+    color: #ffffff;
+    padding: 1rem;
+    border-radius: 10px;
+    width: 100%;
+    font-size: 1.1rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+  }
+  
+  .submit-button:hover {
+    background-color: #66bb6a;
+  }
+  
+  .suggested-plants {
+    margin-top: 1.5rem;
+    font-size: 1.2rem;
+    color: #388e3c;
+    font-weight: 600;
+  }
+  
+  /* Climate and Soil Types Information */
+  .guide-info {
+    margin-top: 4rem;
+    max-width: 1000px;
+    text-align: center;
+  }
+  
+  .guide-info-title {
+    font-size: 2rem;
+    font-weight: 700;
+    color: #388e3c;
+    margin-bottom: 1.5rem;
+  }
+  
+  .guide-info-text {
+    font-size: 1rem;
+    color: #555555;
+    margin-bottom: 2rem;
+  }
+  
+  .info-cards {
+    display: flex;
+    justify-content: space-around;
+    gap: 1.5rem;
+    flex-wrap: wrap;
+  }
+  
+  .info-card {
+    background-color: #ffffff;
+    padding: 1.5rem;
+    border-radius: 15px;
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1);
+    width: 30%;
+    min-width: 250px;
+    transition: transform 0.3s ease;
+  }
+  
+  .info-card:hover {
+    transform: translateY(-10px);
+  }
+  
+  .info-card-title {
+    font-size: 1.4rem;
+    font-weight: 600;
+    color: #388e3c;
+  }
+  
+  .info-card-text {
+    font-size: 1rem;
+    color: #555555;
+    margin-top: 1rem;
+  }
+  
+  /* Page Animation */
+  @keyframes fadeIn {
+    0% { opacity: 0; }
+    100% { opacity: 1; }
+  }
+  
+  /* Responsive Design */
+  @media (max-width: 768px) {
+    .info-cards {
+      flex-direction: column;
+      align-items: center;
+    }
+  
+    .info-card {
+      width: 80%;
+      margin-bottom: 1.5rem;
+    }
+  }
+  

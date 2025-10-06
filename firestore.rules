@@ -1,0 +1,24 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // General rule for all collections: Authenticated users can read/write
+    match /{document=**} {
+      allow read: if true;  // Allow anyone to read
+      allow write: if request.auth != null;  // Authenticated users can write
+    }
+
+    // Specific rule for 'qaPosts' collection: Only the admin can write, others can read
+    match /qaPosts/{docId} {
+      allow read: if true;  // Anyone can read the questions
+      allow write: if request.auth != null && request.auth.token.email == "admin@gmail.com";  // Only admin can write
+    }
+
+    // Specific rule for 'treeIdentifications' collection: Users can only read/write their own entries
+    match /treeIdentifications/{docId} {
+      allow read: if request.auth != null && request.auth.uid == resource.data.userId;  // Users can read their own entries
+      allow write: if request.auth != null && request.auth.uid == request.resource.data.userId;  // Users can write their own entries
+    }
+
+  }
+}
